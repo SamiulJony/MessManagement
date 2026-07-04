@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "323036796616",
+    "project_id": "messmanagement-ded4b",
+    "storage_bucket": "messmanagement-ded4b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323036796616:android:27e028f262d531a972f7fd",
+        "android_client_info": {
+          "package_name": "com.babulgamit.messmanagementapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBP8ZWwiOeD93a_Xt9TXv2oou-NGmRofbQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+    
+  ],
+  "configuration_version": "1"
+}

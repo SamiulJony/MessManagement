@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mess Management</string>
+
+    <!-- ====== Facebook Login placeholders ======
+         Replace these with the values from your Facebook developer app
+         (https://developers.facebook.com/apps) to enable Facebook sign-in.
+         The fb_login_protocol_scheme must be "fb" + your app id. -->
+    <string name="facebook_app_id">0</string>
+    <string name="facebook_client_token">0</string>
+    <string name="fb_login_protocol_scheme">fb0</string>
+</resources>
